@@ -10,10 +10,8 @@ To run the app, clone it and open the project in XCode.
 
 Moves are formatted as follows: <row> <column>
 
-So 0 1 corresponds to:
-- .X.
-- ...
-- ... 
+So 0 1 corresponds to the middle top
 
 ## Built with
 - Swift
+
