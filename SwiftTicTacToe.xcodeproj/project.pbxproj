@@ -20,6 +20,8 @@
 
 /* Begin PBXFileReference section */
 		CDC254192F36DD9000BD58D4 /* SwiftTicTacToe */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = SwiftTicTacToe; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDC2542A2F36DDC600BD58D4 /* Demo 6.35.51 PM.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Demo 6.35.51 PM.png"; sourceTree = "<group>"; };
+		CDC2542F2F36DDED00BD58D4 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,8 +46,10 @@
 		CDC254102F36DD9000BD58D4 = {
 			isa = PBXGroup;
 			children = (
+				CDC2542F2F36DDED00BD58D4 /* README.md */,
 				CDC2541B2F36DD9000BD58D4 /* SwiftTicTacToe */,
 				CDC2541A2F36DD9000BD58D4 /* Products */,
+				CDC2542A2F36DDC600BD58D4 /* Demo 6.35.51 PM.png */,
 			);
 			sourceTree = "<group>";
 		};
